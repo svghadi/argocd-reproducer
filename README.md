@@ -14,7 +14,7 @@ spec:
   source:
     path: ./
     repoURL: 'https://github.com/svghadi/argocd-reproducer.git'
-    targetRevision: oom
+    targetRevision: img-err
   syncPolicy:
     automated:
       enabled: true
